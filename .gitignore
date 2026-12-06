@@ -5,3 +5,6 @@ zig-out
 
 # file operations
 *.txt
+
+# code generate from zig translate-c
+c.zig
