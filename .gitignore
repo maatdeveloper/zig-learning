@@ -8,3 +8,5 @@ zig-out
 
 # code generate from zig translate-c
 c.zig
+stdio.zig
+spng.zig
