@@ -14,7 +14,7 @@ O Roadmap consiste em oito etapas, passando pelo aprendizado da linguagem, cria√
 
 ## Roadmap
 
-- [ ] [Zig Programming Language](https://pedropark99.github.io/zig-book/)
+- [X] [Zig Programming Language](https://pedropark99.github.io/zig-book/)
 - [ ] [Open Data Structures](https://opendatastructures.org/)
 - [ ] [Computational Geometry](https://cimec.org.ar/foswiki/pub/Main/Cimec/GeometriaComputacional/DeBerg_-_Computational_Geometry_-_Algorithms_and_Applications_2e.pdf)
 - [ ] [Programming Challenges](https://i.cs.hku.hk/~provinci/files/b2-programming_challenges.pdf)
